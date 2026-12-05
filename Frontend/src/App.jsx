@@ -5,6 +5,7 @@ import PortfolioPreview from './components/PortfolioPreview'
 import SiteHeader from './components/SiteHeader'
 import TemplateShowcase from './components/TemplateShowcase'
 import { defaultPortfolio, portfolioTemplates } from './data/portfolioTemplates'
+import LoginPage from './pages/LoginPage'
 import './App.css'
 
 function HomePage() {
@@ -185,6 +186,7 @@ function AppRoutes() {
       <Route path="/templates" element={<TemplatesPage />} />
       <Route path="/templates/:slug" element={<TemplateDetailPage />} />
       <Route path="/builder" element={<BuilderPage />} />
+      <Route path="/login" element={<LoginPage />} />
       <Route path="*" element={<main className="not-found-page"><h1>Page not found</h1><Link className="button-primary" to="/">Go home</Link></main>} />
     </Routes>
   )
