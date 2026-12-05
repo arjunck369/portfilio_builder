@@ -1,0 +1,69 @@
+.template-card {
+  min-width: 0;
+}
+
+.template-card-preview {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid #e8e9e3;
+  border-radius: 6px;
+  background: #fff;
+  text-decoration: none;
+  transition: box-shadow 160ms ease, transform 160ms ease;
+}
+
+.template-card-preview:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px #303a3118;
+}
+
+.template-card-preview .portfolio-preview {
+  width: 100%;
+  min-height: 270px;
+  border: 0;
+  border-radius: 0;
+}
+
+.free-pill {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 8px;
+  border-radius: 20px;
+  background: #fffefa;
+  color: #617461;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+.template-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.template-card-info h3 {
+  margin: 4px 0 0;
+  color: #364238;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.template-category {
+  color: #899187;
+  font-size: 8px;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+}
+
+.template-card > p {
+  margin: 8px 0 0;
+  color: #818a80;
+  font-size: 10px;
+  line-height: 1.7;
+}
