@@ -11,6 +11,7 @@ export default function SiteHeader() {
       <nav className="site-nav" aria-label="Main navigation">
         <Link to="/templates">Templates</Link>
         <a href="/#how-it-works">How it works</a>
+        <Link className="site-login-link" to="/login">Log in</Link>
         <Link className="site-header-cta" to={actionTo}>{actionLabel}<span>↗</span></Link>
       </nav>
     </header>
